@@ -21,6 +21,9 @@ Aqui você pode ver o sistema operando em diferentes cenários:
 | Cenário 3: Detecção Suco | Cenário 4: Múltiplos Itens | 
 | :---: | :---: | 
 | ![Print 3 - Suco](TelasAplicacao/nutren_suco_ft9.jpg) | ![Print 4 - Mix](TelasAplicacao/nutren_suco_ft6.jpg) |
+| Cenário 5: Detecção Nutren ambiente escuro | Cenário 6: Suco em pó embiente escuro |  
+| ![Print 5 - Suco](TelasAplicacao/nutren_suco_ft7.jpg) | ![Print 4 - Mix](TelasAplicacao/suco_po_escuro.jpg) |
+
 
 ---
 
