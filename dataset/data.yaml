@@ -1,0 +1,8 @@
+path: C:/Users/Mateus/Desktop/ZenixSec/zenix-seguranca-hub/dataset
+train: train/images
+val: val/images
+
+nc: 2
+names:
+  0: Nutren
+  1: suco_po
